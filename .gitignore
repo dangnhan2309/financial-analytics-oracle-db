@@ -1,0 +1,27 @@
+# FastAPI / project config
+.env.*
+*.env
+
+# Logs
+*.log
+
+# Database / local files
+*.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE (bạn yêu cầu thêm)
+.vs/
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual env (quan trọng)
+.venv/
+venv/
+env/
